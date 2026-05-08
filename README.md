@@ -14,7 +14,7 @@
 
 ## 🧠 Sobre mim
 
-💻 Professor da Universidade do Senac desenvolvimento de sistemas com foco em prática real  
+💻 Professor da Universidade do Senac, Engenheiro de software com foco em prática real  
 
 📚 Especialista em ensino de desenvolvimento web 
 
